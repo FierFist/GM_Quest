@@ -1,1 +1,1 @@
-фывыфвфы
+[[Locksmith Table] Слесарный стол](https://github.com/FooXeeD/Ghost-dev/wiki/%5BLocksmith-Table%5D-%D0%A1%D0%BB%D0%B5%D1%81%D0%B0%D1%80%D0%BD%D1%8B%D0%B9-%D1%81%D1%82%D0%BE%D0%BB)
