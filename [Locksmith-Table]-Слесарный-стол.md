@@ -2,5 +2,6 @@
 
 ![iskhodnik_stol_slesarya7](https://github.com/user-attachments/assets/cda1450d-662a-47a0-bbde-ef9bd0f61014)
 
-"RECIPE_NAME"
+## `"RECIPE NAME"`
+Текст.
 Название рецепта, которое отображается на панели стола.
