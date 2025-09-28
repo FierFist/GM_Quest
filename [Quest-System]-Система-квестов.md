@@ -1,4 +1,4 @@
-Quest System - это мод для DayZ, который добавляет в игру квестовую систему с системой диалогов. 
+Quest System - это мод для DayZ, который добавляет в игру квестовую систему с системой диалогов и репутации. 
 
 ![system_quest](https://github.com/user-attachments/assets/5acbe7db-f7c5-42f6-916e-ab787f11fb40)
 
