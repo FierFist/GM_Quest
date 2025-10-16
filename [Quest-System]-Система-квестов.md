@@ -314,64 +314,21 @@ ID НПС. Должен совпадать с Вашим НПС, для кото
 Координаты объекта в формате "0 0 0".
 - - - ### `"ORIENTATION":`
 Ориентация объекта в формате "0 0 0".
-## `Примеры квестов:`
-`    {`
-        `"ID": 1,`
-        `"RELOAD_QUEST": 10,`
-        `"TIME_LIMIT_FOR_QUEST": 7200,`
-        `"QUEST_NAME": "Принести яблоко",`
-        `"DESCRIPTION_SHORT": "Нужно найти и принести яблоко",`
-        `"DESCRIPTION": "Принести мне яблоко",`
-        `"QUEST_REQUIRED": "",`
-        `"GLOBAL_TYPE": 3,`
-        `"UNIQUE": 1,`
-        `"DAY_QUEST": ["Monday"],`
-        `"HOUR_START": 0,`
-        `"MINUTE_START": 0,`
-        `"HOUR_FINISH": 23,`
-        `"MINUTE_FINISH": 59,`
-        `"TARGETS": [`
-            `{`
-                `"TYPE_OBJECT": "Apple",`
-                `"DESCRIPTION": "Чищенный картофель",`
-                `"TYPE_QUEST": 3,`
-                `"COUNT": 2,`
-                `"SETTINGS": "-1|100|-1"`
-            `},`
-            `{`
-                `"TYPE_OBJECT": "Pear",`
-                `"DESCRIPTION": "Чищенный картофель",`
-                `"TYPE_QUEST": 3,`
-                `"COUNT": 2,`
-                `"SETTINGS": "-1|100%|-1"`
-            `},`
-            `{`
-                `"TYPE_OBJECT": "Screwdriver",`
-                `"DESCRIPTION": "Отвёртка",`
-                `"TYPE_QUEST": 3,`
-                `"COUNT": 2,`
-                `"SETTINGS": "-1|-1|-1"`
-            `}`
-        `],`
-        `"REWARDS": [`
-            `{`
-                `"TYPE_OBJECT": "WaterBottle",`
-                `"QUANTITY": "50",`
-                `"DESCRIPTION": "Пиво",`
-                `"COUNT": 1,`
-                `"HEALTH_LEVEL": 0,`
-                `"SETTINGS": "4096"`
-            `},`
-            `{`
-                `"TYPE_OBJECT": "WaterBottle",`
-                `"QUANTITY": "40%",`
-                `"DESCRIPTION": "Водка",`
-                `"COUNT": 1,`
-                `"HEALTH_LEVEL": 0,`
-                `"SETTINGS": "2048"`
-            `}`
-        `],`
-        `"REPUTATION_REWARD": 40,`
-        `"NEED_REPUTATION": 0,`
-        `"REPUTATION_PENALTY": 25`
-    `}`
+## `Настройка квестов (вопрос-ответ):`
+- ### `"Как настроить доступность квеста по времени":`
+И так, все квесты можно разделить на несколько категорий: одноразовые, доступные через промежутки времени, доступные по расписанию
+Одноразовые:
+Для того, что бы квест был одноразовым, необходимо установить:
+RELOAD_QUEST: -1
+UNIQUE: 0
+Доступные через промежутки времени:
+RELOAD_QUEST: 7200 (в данном случае, квест будет доступен через 2 часа)
+UNIQUE: 0
+Доступные по расписанию:
+RELOAD_QUEST: 1 (достаточно установить 1 секунду, так как квест запускается по расписанию)
+UNIQUE: 1
+DAY_QUEST": ["Monday"],
+HOUR_START": 0
+MINUTE_START": 0        
+HOUR_FINISH": 23
+MINUTE_FINISH": 59
