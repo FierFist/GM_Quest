@@ -315,64 +315,63 @@ ID НПС. Должен совпадать с Вашим НПС, для кото
 - - - ### `"ORIENTATION":`
 Ориентация объекта в формате "0 0 0".
 ## `Примеры квестов:`
-`выавы`
-    {
-        "ID": 1,
-        "RELOAD_QUEST": 10,
-        "TIME_LIMIT_FOR_QUEST": 7200,
-        "QUEST_NAME": "Принести яблоко",
-        "DESCRIPTION_SHORT": "Нужно найти и принести яблоко",
-        "DESCRIPTION": "Принести мне яблоко",
-        "QUEST_REQUIRED": "",
-        "GLOBAL_TYPE": 3,
-        "UNIQUE": 1,
-        "DAY_QUEST": ["Monday"],
-        "HOUR_START": 0,
-        "MINUTE_START": 0,
-        "HOUR_FINISH": 23,
-        "MINUTE_FINISH": 59,
-        "TARGETS": [
-            {
-                "TYPE_OBJECT": "Apple",
-                "DESCRIPTION": "Чищенный картофель",
-                "TYPE_QUEST": 3,
-                "COUNT": 2,
-                "SETTINGS": "-1|100|-1"
-            },
-            {
-                "TYPE_OBJECT": "Pear",
-                "DESCRIPTION": "Чищенный картофель",
-                "TYPE_QUEST": 3,
-                "COUNT": 2,
-                "SETTINGS": "-1|100%|-1"
-            },
-            {
-                "TYPE_OBJECT": "Screwdriver",
-                "DESCRIPTION": "Отвёртка",
-                "TYPE_QUEST": 3,
-                "COUNT": 2,
-                "SETTINGS": "-1|-1|-1"
-            }
-        ],
-        "REWARDS": [
-            {
-                "TYPE_OBJECT": "WaterBottle",
-                "QUANTITY": "50",
-                "DESCRIPTION": "Пиво",
-                "COUNT": 1,
-                "HEALTH_LEVEL": 0,
-                "SETTINGS": "4096"
-            },
-            {
-                "TYPE_OBJECT": "WaterBottle",
-                "QUANTITY": "40%",
-                "DESCRIPTION": "Водка",
-                "COUNT": 1,
-                "HEALTH_LEVEL": 0,
-                "SETTINGS": "2048"
-            }
-        ],
-        "REPUTATION_REWARD": 40,
-        "NEED_REPUTATION": 0,
-        "REPUTATION_PENALTY": 25
-    }
+`    {`
+        `"ID": 1,`
+        `"RELOAD_QUEST": 10,`
+        `"TIME_LIMIT_FOR_QUEST": 7200,`
+        `"QUEST_NAME": "Принести яблоко",`
+        `"DESCRIPTION_SHORT": "Нужно найти и принести яблоко",`
+        `"DESCRIPTION": "Принести мне яблоко",`
+        `"QUEST_REQUIRED": "",`
+        `"GLOBAL_TYPE": 3,`
+        `"UNIQUE": 1,`
+        `"DAY_QUEST": ["Monday"],`
+        `"HOUR_START": 0,`
+        `"MINUTE_START": 0,`
+        `"HOUR_FINISH": 23,`
+        `"MINUTE_FINISH": 59,`
+        `"TARGETS": [`
+            `{`
+                `"TYPE_OBJECT": "Apple",`
+                `"DESCRIPTION": "Чищенный картофель",`
+                `"TYPE_QUEST": 3,`
+                `"COUNT": 2,`
+                `"SETTINGS": "-1|100|-1"`
+            `},`
+            `{`
+                `"TYPE_OBJECT": "Pear",`
+                `"DESCRIPTION": "Чищенный картофель",`
+                `"TYPE_QUEST": 3,`
+                `"COUNT": 2,`
+                `"SETTINGS": "-1|100%|-1"`
+            `},`
+            `{`
+                `"TYPE_OBJECT": "Screwdriver",`
+                `"DESCRIPTION": "Отвёртка",`
+                `"TYPE_QUEST": 3,`
+                `"COUNT": 2,`
+                `"SETTINGS": "-1|-1|-1"`
+            `}`
+        `],`
+        `"REWARDS": [`
+            `{`
+                `"TYPE_OBJECT": "WaterBottle",`
+                `"QUANTITY": "50",`
+                `"DESCRIPTION": "Пиво",`
+                `"COUNT": 1,`
+                `"HEALTH_LEVEL": 0,`
+                `"SETTINGS": "4096"`
+            `},`
+            `{`
+                `"TYPE_OBJECT": "WaterBottle",`
+                `"QUANTITY": "40%",`
+                `"DESCRIPTION": "Водка",`
+                `"COUNT": 1,`
+                `"HEALTH_LEVEL": 0,`
+                `"SETTINGS": "2048"`
+            `}`
+        `],`
+        `"REPUTATION_REWARD": 40,`
+        `"NEED_REPUTATION": 0,`
+        `"REPUTATION_PENALTY": 25`
+    `}`
