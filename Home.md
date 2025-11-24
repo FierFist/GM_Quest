@@ -1,5 +1,5 @@
-# GHOST's dev
-Описание готовых модификаций, их настройка, и актуальные изменения (последние обновления).
+# GHOST's dev  
+成品模组说明、它们的配置方式，以及当前的改动（最新更新）
 
 Description of ready-made modifications, their configuration, and current changes (latest updates).
 
